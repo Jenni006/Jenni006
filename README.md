@@ -1,60 +1,81 @@
-# 💫 About Me:
-Hey, I'm Jennifer 👋<br>CS undergrad @ SRMIST specialising in AI & ML. I build things — not just study them.<br><br>Hackathon Winner. Fast learner. Always shipping.<br><br>What I'm working on<br> AI/ML projects at the intersection of real-world infra and intelligent systems<br> Deepening expertise in RAG pipelines, LLMs, and full-stack AI apps<br>🤝 Open to collaborating on AI/ML, backend systems, or anything that solves a real problem<br><br>A few things I've built<br>🏆 SegmentPulse — Fiber network fault diagnosis system (Hackathon 3rd place)<br> NetFixAI — RAG-based telecom ops assistant using LLMs + ChromaDB<br> PulsePay — Parametric income protection for gig workers, auto-triggered payouts<br> AutoCFO — Distributed FinOps system with LLM-based risk detection & cash flow forecasting
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_jennistanly_006) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jennifer-stanly-077535328) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jennifer6kenzo@gmail.com)
+# Jennifer Stanly
 
----
+**Computer Science Undergraduate | Software Engineer**
 
-## 💻 Tech Stack:
+I'm a Computer Science undergraduate at SRMIST, specialising in AI & ML. I enjoy building software that solves practical problems — from full-stack applications and backend systems to applications involving machine learning and LLMs.
 
-### AI / ML <br>
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+Currently exploring better ways to design, build and connect software systems.
 
-### Frontend <br>
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+### About
 
-### Backend <br>
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+- 🎓 B.Tech CSE (AI & ML), SRMIST (2024–2028)
+- 💻 Interested in software engineering, full-stack development and backend systems.
+- 🔍 Exploring RAG, LLM applications and intelligent systems.
+- 🤝 Open to internships, collaborations and interesting engineering problems.
 
-### Databases <br>
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+### Selected Projects
 
-### Tools & DevOps <br>
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**[SegmentPulse](https://github.com/Jenni006/SegmentPulse-Hackathon)**
 
----
+Fiber network fault diagnosis system built to support network monitoring and troubleshooting.
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Jenni006&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Jenni006&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jenni006&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+`React` `FastAPI` `SQLite`
 
----
+🏆 Tanfinet Hackathon — 3rd Place
 
+**[NetFixAI](https://github.com/Jenni006/NetFixAI)**
 
+A RAG-based assistant for telecom network operations, using network logs and retrieval-augmented generation to support troubleshooting.
+
+`Python` `LangChain` `ChromaDB` `LLMs`
+
+**PulsePay**
+
+A parametric income protection platform for gig workers, designed around automated payouts triggered by predefined conditions.
+
+**AutoCFO**
+
+A FinOps platform exploring cash-flow forecasting, financial risk detection and workflow automation using LLMs.
+
+### Technical Skills
+
+**Languages**
+
+Python · Java · JavaScript · TypeScript · SQL
+
+**Frontend**
+
+React · Next.js · Tailwind CSS
+
+**Backend**
+
+Node.js · Express · FastAPI · Flask · REST APIs
+
+**Databases**
+
+PostgreSQL · MySQL · SQLite · Supabase · Prisma
+
+**AI / ML**
+
+LangChain · RAG · ChromaDB · Scikit-learn · NumPy · Pandas
+
+**Tools**
+
+Git · GitHub · Docker · Postman · VS Code
+
+### Experience
+
+**Software Engineer Intern — HomeyX Automation Systems**
+
+Working across frontend development, backend API integrations and intelligent system outputs.
+
+**Full Stack Developer Intern — GenoSpark**
+
+Worked on web application features, communication workflows, SQL validation and functional testing.
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/in/jennifer-stanly-077535328/)
+- [GitHub](https://github.com/Jenni006)
+- [Email](mailto:jennifer6kenzo@gmail.com)
