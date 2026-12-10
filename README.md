@@ -72,7 +72,6 @@ Developed features for an internship management platform, including employee fee
 
 - **Portfolio:** [portfolio-zeta-orpin.vercel.app](https://portfolio-zeta-orpin.vercel.app/)
 - **LinkedIn:** [Jennifer Stanly](https://www.linkedin.com/in/jennifer-stanly-077535328/)
-- **GitHub:** [Jenni006](https://github.com/Jenni006)
 
 ---
 
