@@ -1,81 +1,79 @@
+# Hi, I'm Jennifer Stanly
 
-# Jennifer Stanly
+**Software Engineer | Full-Stack Developer**
 
-**Computer Science Undergraduate | Software Engineer**
+I'm a Computer Science undergraduate at **SRMIST**, specialising in Artificial Intelligence and Machine Learning. I enjoy building practical software solutions, developing full-stack applications, and working across frontend, backend, and database systems.
 
-I'm a Computer Science undergraduate at SRMIST, specialising in AI & ML. I enjoy building software that solves practical problems — from full-stack applications and backend systems to applications involving machine learning and LLMs.
+[Portfolio](https://portfolio-zeta-orpin.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jennifer-stanly-077535328/)
 
-Currently exploring better ways to design, build and connect software systems.
+---
 
-### About
+## Selected Projects
 
-- 🎓 B.Tech CSE (AI & ML), SRMIST (2024–2028)
-- 💻 Interested in software engineering, full-stack development and backend systems.
-- 🔍 Exploring RAG, LLM applications and intelligent systems.
-- 🤝 Open to internships, collaborations and interesting engineering problems.
+### SegmentPulse
+A fiber network monitoring and fault diagnosis platform designed to help identify and analyse connectivity issues across large-scale networks.
 
-### Selected Projects
+**Tech:** React, FastAPI, SQLite  
+**Recognition:** 3rd Place — Tanfinet Hackathon | Team Lead
 
-**[SegmentPulse](https://github.com/Jenni006/SegmentPulse-Hackathon)**
+### NetFixAI
+A RAG-powered assistant for telecom network operations that helps analyse network logs and retrieve relevant troubleshooting insights.
 
-Fiber network fault diagnosis system built to support network monitoring and troubleshooting.
+**Tech:** Python, LangChain, ChromaDB, LLMs
 
-`React` `FastAPI` `SQLite`
+### PulsePay
+A parametric income protection platform for gig workers, designed to trigger payouts when predefined conditions are met.
 
-🏆 Tanfinet Hackathon — 3rd Place
+### AutoCFO
+A financial operations platform focused on cash-flow forecasting, financial risk detection, and workflow automation using LLMs.
 
-**[NetFixAI](https://github.com/Jenni006/NetFixAI)**
+### Elevator EMC Compliance & Virtual Certification Platform
+A platform concept focused on elevator electromagnetic compatibility (EMC) compliance and virtual certification.
 
-A RAG-based assistant for telecom network operations, using network logs and retrieval-augmented generation to support troubleshooting.
+**Recognition:** Grand Finale Finalist — KONE Elevate 2026, One Nation Hackathon  
+**Role:** Team Lead
 
-`Python` `LangChain` `ChromaDB` `LLMs`
+---
 
-**PulsePay**
+## Technical Skills
 
-A parametric income protection platform for gig workers, designed around automated payouts triggered by predefined conditions.
+- **Languages:** Java, Python, JavaScript, TypeScript, SQL
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Node.js, FastAPI, Flask
+- **Databases:** MySQL, PostgreSQL, SQLite, Supabase
+- **AI/ML:** LangChain, RAG, ChromaDB, LLM Integration
+- **Tools:** Git, GitHub, Postman, Prisma
 
-**AutoCFO**
+---
 
-A FinOps platform exploring cash-flow forecasting, financial risk detection and workflow automation using LLMs.
+## Experience
 
-### Technical Skills
+**Software Engineer Intern — HomeyX Automation Systems Pvt. Ltd.**  
+*October 2026 – Present*
 
-**Languages**
+Building role-based dashboards and integrating backend services to display outputs from AI/ML-trained models through the Saachivya platform.
 
-Python · Java · JavaScript · TypeScript · SQL
+**Full Stack Developer Intern — GenoSpark**  
+*August 2026 – October 2026*
 
-**Frontend**
+Developed features for an internship management platform, including employee feedback, admin moderation workflows, and a communications hub. Worked on SQL validation and functional testing.
 
-React · Next.js · Tailwind CSS
+---
 
-**Backend**
+## Achievements & Activities
 
-Node.js · Express · FastAPI · Flask · REST APIs
+- **3rd Place — Tanfinet Hackathon**, Team Lead.
+- **Grand Finale Finalist — KONE Elevate 2026**, One Nation Hackathon, Team Lead.
+- **Corporate Member — CINTEL Association.**
 
-**Databases**
+---
 
-PostgreSQL · MySQL · SQLite · Supabase · Prisma
+## Connect
 
-**AI / ML**
+- **Portfolio:** [portfolio-zeta-orpin.vercel.app](https://portfolio-zeta-orpin.vercel.app/)
+- **LinkedIn:** [Jennifer Stanly](https://www.linkedin.com/in/jennifer-stanly-077535328/)
+- **GitHub:** [Jenni006](https://github.com/Jenni006)
 
-LangChain · RAG · ChromaDB · Scikit-learn · NumPy · Pandas
+---
 
-**Tools**
-
-Git · GitHub · Docker · Postman · VS Code
-
-### Experience
-
-**Software Engineer Intern — HomeyX Automation Systems**
-
-Working across frontend development, backend API integrations and intelligent system outputs.
-
-**Full Stack Developer Intern — GenoSpark**
-
-Worked on web application features, communication workflows, SQL validation and functional testing.
-
-### Connect
-
-- [LinkedIn](https://www.linkedin.com/in/jennifer-stanly-077535328/)
-- [GitHub](https://github.com/Jenni006)
-- [Email](mailto:jennifer6kenzo@gmail.com)
+*Always learning, building, and improving.*
