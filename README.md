@@ -30,7 +30,7 @@ A financial operations platform focused on cash-flow forecasting, financial risk
 ### Elevator EMC Compliance & Virtual Certification Platform
 A platform concept focused on elevator electromagnetic compatibility (EMC) compliance and virtual certification.
 
-**Recognition:** Grand Finale Finalist — KONE Elevate 2026, One Nation Hackathon  
+**Recognition:** Grand Finale Finalist — KONE Elevate 2026, National Hackathon  
 **Role:** Team Lead
 
 ---
@@ -63,7 +63,7 @@ Developed features for an internship management platform, including employee fee
 ## Achievements & Activities
 
 - **3rd Place — Tanfinet Hackathon**, Team Lead.
-- **Grand Finale Finalist — KONE Elevate 2026**, One Nation Hackathon, Team Lead.
+- **Grand Finale Finalist — KONE Elevate 2026**, National Hackathon, Team Lead.
 - **Corporate Member — CINTEL Association.**
 
 ---
